@@ -1,5 +1,5 @@
 # 💫 About Me:
-💫 About Me:<br>Hi there 👋<br><br>Nice meeting you, I'm Sai!<br><br>🔭 I’m currently Pursuing Bachelor Degree specialized in Computer Applications.<br>💬 Ask me about Web development related stuff<br>📫 How to reach me: LinkedIn - @saivox<br>😄 Pronouns: He/His<br>⚡ Fun fact: If I am not coding then I am probably playing games with my friends<br><br>
+Hi there 👋<br><br>Nice meeting you, I'm Sai!<br><br>🔭 I’m currently Pursuing Bachelor Degree specialized in Computer Applications.<br>💬 Ask me about Web development related stuff<br>📫 How to reach me: LinkedIn - @saivox<br>😄 Pronouns: He/His<br>⚡ Fun fact: If I am not coding then I am probably playing games with my friends<br><br>
 
 
 ## 🌐 Socials:
